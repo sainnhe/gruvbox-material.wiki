@@ -30,6 +30,7 @@ To get the definition of all color palettes, see [`autoload/gruvbox_material.vim
 ## Other
 
 - [Firefox](https://github.com/sainnhe/minimal-functional-fox) by [@sainnhe](https://github.com/sainnhe/)
+- [Firefox](https://addons.mozilla.org/firefox/addon/gruvbox-material-dark/) by [@akaij](https://github.com/akaij/)
 - [GTK](https://github.com/sainnhe/gruvbox-material-gtk) by [@sainnhe](https://github.com/sainnhe/)
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe/)
