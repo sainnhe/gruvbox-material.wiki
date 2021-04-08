@@ -26,6 +26,7 @@ To get the definition of all color palettes, see [`autoload/gruvbox_material.vim
 - [Kitty](https://github.com/rsaihe/gruvbox-material-kitty) by [@rsaihe](https://github.com/rsaihe/)
 - [Tilix](https://github.com/sainnhe/gruvbox-material-tilix) by [@sainnhe](https://github.com/sainnhe/)
 - [Windows Terminal](https://gist.github.com/sainnhe/587a1bba123cb25a3ed83ced613c20c0) by [@sainnhe](https://github.com/sainnhe/)
+- [st](https://st.suckless.org/patches/gruvbox-material/) by [@crivotz](https://github.com/crivotz/)
 
 ## Other
 
