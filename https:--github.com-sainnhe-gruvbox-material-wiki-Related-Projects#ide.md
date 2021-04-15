@@ -1,1 +1,0 @@
-[Geany](https://github.com/kdnfgc/gruvbox-material-geany.git) by [@kdnfgc](https://github.com/kdnfgc)
