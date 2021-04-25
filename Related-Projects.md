@@ -15,8 +15,8 @@ To get the definition of all color palettes, see [`autoload/gruvbox_material.vim
 
 ## Code Editors
 
-- [Vim](https://github.com/sainnhe/gruvbox-material) by [@sainnhe](https://github.com/sainnhe)
 - [Sublime Text](https://github.com/KarimLeVallois/gruvbox-material-sublime-text) by [@KarimLeVallois](https://github.com/KarimLeVallois)
+- [Vim](https://github.com/sainnhe/gruvbox-material) by [@sainnhe](https://github.com/sainnhe)
 - [Visual Studio Code](https://github.com/sainnhe/gruvbox-material-vscode) by [@sainnhe](https://github.com/sainnhe)
 
 ## Terminal Emulators
