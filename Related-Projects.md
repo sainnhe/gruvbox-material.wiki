@@ -34,7 +34,7 @@ To get the definition of all color palettes, see [`autoload/gruvbox_material.vim
 
 - [Firefox](https://github.com/sainnhe/minimal-functional-fox) by [@sainnhe](https://github.com/sainnhe/)
 - [Firefox](https://addons.mozilla.org/firefox/addon/gruvbox-material-dark/) by [@akaij](https://github.com/akaij/)
-- [GTK](https://github.com/sainnhe/gruvbox-material-gtk) by [@sainnhe](https://github.com/sainnhe/)
+- [GTK](https://github.com/TheGreatMcPain/gruvbox-material-gtk) by [@TheGreatMcPain](https://github.com/TheGreatMcPain/)
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe/)
 - [Xresources](https://gist.github.com/Cardoso1994/5fbbf98603b44bc986ec18e607b7dbf1) by [@Cardoso1994](https://github.com/Cardoso1994)
