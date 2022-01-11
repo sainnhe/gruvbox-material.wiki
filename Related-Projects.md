@@ -24,6 +24,7 @@ To get the definition of all color palettes, see [`autoload/gruvbox_material.vim
 - [Alacritty](https://gist.github.com/kamek-pf/2eae4f570061a97788a8a9ca4c893797) by [@kamek-pf](https://github.com/kamek-pf/)
 - [Alacritty](https://gist.github.com/sainnhe/ad5cbc4f05c4ced83f80e54d9a75d22f) by [@sainnhe](https://github.com/sainnhe)
 - [iTerm2](https://github.com/AAlakkad/gruvbox-material-iterm2) by [@AAlakkad](https://github.com/AAlakkad)
+- [iTerm2](https://github.com/sainnhe/dotfiles/tree/master/.macos/iTerm2/colors) by [@sainnhe](https://github.com/sainnhe)
 - [Hyper](https://github.com/wheredoesyourmindgo/hyper-gruvbox-material) by [@wheredoesyourmindgo](https://github.com/wheredoesyourmindgo)
 - [Kitty](https://github.com/rsaihe/gruvbox-material-kitty) by [@rsaihe](https://github.com/rsaihe/)
 - [Konsole](https://store.kde.org/c/1638318) by [@sainnhe](https://github.com/sainnhe/)
