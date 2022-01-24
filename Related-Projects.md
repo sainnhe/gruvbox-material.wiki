@@ -2,11 +2,11 @@
 
 This wiki page lists some ports of this color scheme for other apps.
 
-This page can be edited by anyone. If you've ported this color scheme to another app, feel free to share it here ;)
+This page can be edited by anyone. If you ported this color scheme to other apps, feel free to share them here ;)
 
-To get the definition of all color palettes, see [`autoload/gruvbox_material.vim`](https://github.com/sainnhe/gruvbox-material/blob/master/autoload/gruvbox_material.vim)(TUI apps) and [`src/palette`](https://github.com/sainnhe/gruvbox-material-vscode/tree/master/src/palette)(GUI apps). Also, you can subscribe to [#28](https://github.com/sainnhe/gruvbox-material/issues/28) to get the updates to the color palettes.
+Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gruvbox-material/blob/master/autoload/gruvbox_material.vim)
 
-**Note**: The following projects are sorted by alphabet.
+**Note:** The following projects are sorted by lexicographically.
 
 ## IDE
 
