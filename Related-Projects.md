@@ -39,6 +39,7 @@ Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gru
 - [GTK](https://github.com/TheGreatMcPain/gruvbox-material-gtk) by [@TheGreatMcPain](https://github.com/TheGreatMcPain/)
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe/)
+- [Ulauncher](https://github.com/gustavothecoder/ulauncher-gruvbox-material) by [@gustavothecoder](https://github.com/gustavothecoder)
 - [Xresources](https://gist.github.com/Cardoso1994/5fbbf98603b44bc986ec18e607b7dbf1) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Zathura](https://gist.github.com/Cardoso1994/8ff7831623e0d85061d20462f10ab301) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe/)
