@@ -38,6 +38,7 @@ Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gru
 - [Firefox](https://addons.mozilla.org/firefox/addon/gruvbox-material-dark/) by [@akaij](https://github.com/akaij/)
 - [GTK](https://github.com/TheGreatMcPain/gruvbox-material-gtk) by [@TheGreatMcPain](https://github.com/TheGreatMcPain/)
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
+- [Slack](https://gist.github.com/gustavothecoder/d6e92a4a127f151813b347a2464f40da) by [@gustavothecoder](https://github.com/gustavothecoder)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe/)
 - [Ulauncher](https://github.com/gustavothecoder/ulauncher-gruvbox-material) by [@gustavothecoder](https://github.com/gustavothecoder)
 - [Xresources](https://gist.github.com/Cardoso1994/5fbbf98603b44bc986ec18e607b7dbf1) by [@Cardoso1994](https://github.com/Cardoso1994)
