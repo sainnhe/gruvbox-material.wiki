@@ -2,7 +2,7 @@
 
 This wiki page lists some ports of this color scheme for other apps.
 
-This page can be edited by anyone. If you ported this color scheme to other apps, feel free to share them here ;)
+This page can be edited by anyone. If you ported this color scheme to another app, feel free to share it here ;)
 
 Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gruvbox-material/blob/master/autoload/gruvbox_material.vim)
 
@@ -23,9 +23,9 @@ Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gru
 
 - [Alacritty](https://gist.github.com/kamek-pf/2eae4f570061a97788a8a9ca4c893797) by [@kamek-pf](https://github.com/kamek-pf/)
 - [Alacritty](https://gist.github.com/sainnhe/ad5cbc4f05c4ced83f80e54d9a75d22f) by [@sainnhe](https://github.com/sainnhe)
+- [Hyper](https://github.com/wheredoesyourmindgo/hyper-gruvbox-material) by [@wheredoesyourmindgo](https://github.com/wheredoesyourmindgo)
 - [iTerm2](https://github.com/AAlakkad/gruvbox-material-iterm2) by [@AAlakkad](https://github.com/AAlakkad)
 - [iTerm2](https://github.com/sainnhe/dotfiles/tree/master/.macos/iTerm2/colors) by [@sainnhe](https://github.com/sainnhe)
-- [Hyper](https://github.com/wheredoesyourmindgo/hyper-gruvbox-material) by [@wheredoesyourmindgo](https://github.com/wheredoesyourmindgo)
 - [Kitty](https://github.com/rsaihe/gruvbox-material-kitty) by [@rsaihe](https://github.com/rsaihe/)
 - [Konsole](https://store.kde.org/c/1638318) by [@sainnhe](https://github.com/sainnhe/)
 - [St](https://st.suckless.org/patches/gruvbox-material/) by [@crivotz](https://github.com/crivotz/)
@@ -45,5 +45,4 @@ Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gru
 - [Xresources](https://gist.github.com/Cardoso1994/5fbbf98603b44bc986ec18e607b7dbf1) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Zathura](https://gist.github.com/Cardoso1994/8ff7831623e0d85061d20462f10ab301) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe/)
-
 
