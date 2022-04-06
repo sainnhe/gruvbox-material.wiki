@@ -40,6 +40,7 @@ Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gru
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Openbox](https://github.com/nathanielevan/gruvbox-material-openbox) by [@nathanielevan](https://github.com/nathanielevan/)
 - [Slack](https://gist.github.com/gustavothecoder/d6e92a4a127f151813b347a2464f40da) by [@gustavothecoder](https://github.com/gustavothecoder)
+- [Telegram Desktop](https://github.com/nathanielevan/gruvbox-material-telegram) by [@nathanielevan](https://github.com/nathanielevan/)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe/)
 - [Ulauncher](https://github.com/gustavothecoder/ulauncher-gruvbox-material) by [@gustavothecoder](https://github.com/gustavothecoder)
 - [Xresources](https://gist.github.com/Cardoso1994/5fbbf98603b44bc986ec18e607b7dbf1) by [@Cardoso1994](https://github.com/Cardoso1994)
