@@ -31,6 +31,7 @@ Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gru
 - [Konsole](https://store.kde.org/c/1638318) by [@sainnhe](https://github.com/sainnhe/)
 - [St](https://st.suckless.org/patches/gruvbox-material/) by [@crivotz](https://github.com/crivotz/)
 - [Tilix](https://github.com/sainnhe/gruvbox-material-tilix) by [@sainnhe](https://github.com/sainnhe/)
+- [Wezterm](https://gist.github.com/theoriginalstove/89aa16316a756721816886398080dbd6) by [@theoriginalstove](https://github.com/theoriginalstove)
 - [Windows Terminal](https://gist.github.com/sainnhe/587a1bba123cb25a3ed83ced613c20c0) by [@sainnhe](https://github.com/sainnhe/)
 
 ## Other
