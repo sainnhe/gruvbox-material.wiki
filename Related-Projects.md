@@ -36,6 +36,7 @@ Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gru
 
 ## Other
 
+- [Base16](https://github.com/MayushKumar/base16-gruvbox-material-scheme) by [@MayushKumar](https://github.com/MayushKumar/)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [Firefox](https://addons.mozilla.org/firefox/addon/gruvbox-material-dark/) by [@akaij](https://github.com/akaij/)
 - [GTK](https://github.com/TheGreatMcPain/gruvbox-material-gtk) by [@TheGreatMcPain](https://github.com/TheGreatMcPain/)
