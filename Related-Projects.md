@@ -39,6 +39,7 @@ Color reference: [/autoload/gruvbox_material.vim](https://github.com/sainnhe/gru
 - [Base16](https://github.com/MayushKumar/base16-gruvbox-material-scheme) by [@MayushKumar](https://github.com/MayushKumar/)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [Firefox](https://addons.mozilla.org/firefox/addon/gruvbox-material-dark/) by [@akay](https://github.com/akay/)
+- [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
 - [GTK](https://github.com/TheGreatMcPain/gruvbox-material-gtk) by [@TheGreatMcPain](https://github.com/TheGreatMcPain/)
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Openbox](https://github.com/nathanielevan/gruvbox-material-openbox) by [@nathanielevan](https://github.com/nathanielevan/)
