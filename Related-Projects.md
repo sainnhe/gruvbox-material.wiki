@@ -33,6 +33,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Tilix](https://github.com/sainnhe/gruvbox-material-tilix) by [@sainnhe](https://github.com/sainnhe/)
 - [Wezterm](https://gist.github.com/theoriginalstove/89aa16316a756721816886398080dbd6) by [@theoriginalstove](https://github.com/theoriginalstove)
 - [Windows Terminal](https://gist.github.com/sainnhe/587a1bba123cb25a3ed83ced613c20c0) by [@sainnhe](https://github.com/sainnhe/)
+- [Foot](https://gist.github.com/RAR27/71f882adb28b7870b6643cd9eb0e944a) by [@RAR27](https://github.com/RAR27/)
 
 ## Other
 
