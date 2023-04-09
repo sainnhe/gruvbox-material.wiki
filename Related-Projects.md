@@ -40,6 +40,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Base16](https://github.com/MayushKumar/base16-gruvbox-material-scheme) by [@MayushKumar](https://github.com/MayushKumar/)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
 - [Firefox](https://addons.mozilla.org/firefox/addon/gruvbox-material-dark/) by [@akay](https://github.com/akay/)
+- [Firefox Color](https://color.firefox.com/?theme=XQAAAALAAQAAAAAAAABBKYhm849SCia9U4KEGccwS-xMDPr5iE6wEt17lnFu4uAqMsdEr66zA4hyQFpjnIdIqexC6jlknKuXl1s8BT5CTE9taJqYquemQpM94ifOSRXzJBWbepqBXQoDe2X0oycWlolvEkW4uAMgirhAhX6xZ31fSmkM1jC0flTzCyXQaxy2MF1vUxC0XZ2W71YMk15nG3YoM2I7vmxa4OADv0CpBDBr6WPtEYBJaYfhDaKUopbw3LXEDFSrRsE2Wf_sNLaI) by [@RAR27](https://github.com/RAR27/)
 - [Gitea](https://git.sainnhe.dev/sainnhe/gitea-themes) by [@sainnhe](https://git.sainnhe.dev/sainnhe)
 - [GTK](https://github.com/TheGreatMcPain/gruvbox-material-gtk) by [@TheGreatMcPain](https://github.com/TheGreatMcPain/)
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
