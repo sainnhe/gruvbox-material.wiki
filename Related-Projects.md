@@ -45,6 +45,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [GTK](https://github.com/TheGreatMcPain/gruvbox-material-gtk) by [@TheGreatMcPain](https://github.com/TheGreatMcPain/)
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Openbox](https://github.com/nathanielevan/gruvbox-material-openbox) by [@nathanielevan](https://github.com/nathanielevan/)
+- [Phinger Cursors](https://github.com/RAR27/phinger-cursors-gruvbox-material) by [@RAR27](https://github.com/RAR27/)
 - [Slack](https://gist.github.com/gustavothecoder/d6e92a4a127f151813b347a2464f40da) by [@gustavothecoder](https://github.com/gustavothecoder)
 - [Telegram Desktop](https://github.com/nathanielevan/gruvbox-material-telegram) by [@nathanielevan](https://github.com/nathanielevan/)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe/)
