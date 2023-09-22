@@ -34,6 +34,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Tilix](https://github.com/sainnhe/gruvbox-material-tilix) by [@sainnhe](https://github.com/sainnhe/)
 - [Wezterm](https://gist.github.com/theoriginalstove/89aa16316a756721816886398080dbd6) by [@theoriginalstove](https://github.com/theoriginalstove)
 - [Windows Terminal](https://gist.github.com/sainnhe/587a1bba123cb25a3ed83ced613c20c0) by [@sainnhe](https://github.com/sainnhe/)
+- [XFCE4 Terminal](https://github.com/xelser/gruvbox-xfce4-terminal) by [@xelser](https://github.com/xelser/)
 
 ## Other
 
@@ -47,6 +48,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Openbox](https://github.com/nathanielevan/gruvbox-material-openbox) by [@nathanielevan](https://github.com/nathanielevan/)
 - [Phinger Cursors](https://github.com/rehanzo/phinger-cursors-gruvbox-material) by [@rehanzo](https://github.com/rehanzo/)
+- [Polybar](https://github.com/xelser/gruvbox-polybar) by [@xelser](https://github.com/xelser/)
 - [Slack](https://gist.github.com/gustavothecoder/d6e92a4a127f151813b347a2464f40da) by [@gustavothecoder](https://github.com/gustavothecoder)
 - [Telegram Desktop](https://github.com/nathanielevan/gruvbox-material-telegram) by [@nathanielevan](https://github.com/nathanielevan/)
 - [Tmux](https://www.sainnhe.dev/post/status-line-config/) by [@sainnhe](https://github.com/sainnhe/)
