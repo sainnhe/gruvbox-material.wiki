@@ -52,6 +52,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [GTK](https://github.com/TheGreatMcPain/gruvbox-material-gtk) by [@TheGreatMcPain](https://github.com/TheGreatMcPain/)
 - [i3wm](https://gist.github.com/Cardoso1994/80641d652a4adcf6c8f718ebc3770ab9) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Openbox](https://github.com/nathanielevan/gruvbox-material-openbox) by [@nathanielevan](https://github.com/nathanielevan/)
+- [Papirus Folders](https://github.com/xelser/gruvbox-papirus-folders) by [@xelser](https://github.com/xelser/)
 - [Phinger Cursors](https://github.com/rehanzo/phinger-cursors-gruvbox-material) by [@rehanzo](https://github.com/rehanzo/)
 - [Polybar](https://github.com/xelser/gruvbox-polybar) by [@xelser](https://github.com/xelser/)
 - [Slack](https://gist.github.com/gustavothecoder/d6e92a4a127f151813b347a2464f40da) by [@gustavothecoder](https://github.com/gustavothecoder)
