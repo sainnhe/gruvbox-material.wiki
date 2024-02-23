@@ -26,6 +26,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 
 ## Terminal Emulators
 
+- [Alacritty](https://github.com/alacritty/alacritty-theme) by [@alacritty](https://github.com/alacritty)
 - [Alacritty](https://gist.github.com/kamek-pf/2eae4f570061a97788a8a9ca4c893797) by [@kamek-pf](https://github.com/kamek-pf/)
 - [Alacritty](https://gist.github.com/sainnhe/ad5cbc4f05c4ced83f80e54d9a75d22f) by [@sainnhe](https://github.com/sainnhe)
 - [Foot](https://gist.github.com/rehanzo/71f882adb28b7870b6643cd9eb0e944a) by [@rehanzo](https://github.com/rehanzo/)
