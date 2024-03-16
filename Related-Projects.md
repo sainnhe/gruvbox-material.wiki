@@ -10,8 +10,8 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 
 ## IDE
 
-- [Xcode](https://github.com/zxYin/gruvbox-material-for-xcode) by [@zxYin](https://github.com/zxYin)
 - [Intellij](https://github.com/gnakic/jetbrains-gruvbox-material) by [@gnakic](https://github.com/gnakic)
+- [Xcode](https://github.com/zxYin/gruvbox-material-for-xcode) by [@zxYin](https://github.com/zxYin)
 
 ## Code Editors
 
