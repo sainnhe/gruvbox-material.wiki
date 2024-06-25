@@ -45,6 +45,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 ## Other
 
 - [Base16](https://github.com/MayushKumar/base16-gruvbox-material-scheme) by [@MayushKumar](https://github.com/MayushKumar/)
+- [bat](https://github.com/molchalin/gruvbox-material-bat) by [@molchalin](https://github.com/molchalin/gruvbox-material-bat)
 - [dipc](https://github.com/doprz/dipc/) by [@doprz](https://github.com/doprz/)
 - [Dunst](https://github.com/xelser/gruvbox-dunst) by [@xelser](https://github.com/xelser/)
 - [Firefox](https://addons.mozilla.org/en-US/firefox/user/17205611/) by [@sainnhe](https://github.com/sainnhe/)
