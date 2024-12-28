@@ -65,4 +65,4 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Xresources](https://gist.github.com/Cardoso1994/5fbbf98603b44bc986ec18e607b7dbf1) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Zathura](https://gist.github.com/Cardoso1994/8ff7831623e0d85061d20462f10ab301) by [@Cardoso1994](https://github.com/Cardoso1994)
 - [Zsh](https://github.com/sainnhe/dotfiles/tree/master/.zsh-theme) by [@sainnhe](https://github.com/sainnhe/)
-
+- [Qutebrowser](https://github.com/aehabdelouadoud/qutebrowser-gruvboxmaterial) by [@aehabdelouadoud](https://github.com/aehabdelouadoud/)
