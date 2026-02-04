@@ -22,7 +22,8 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Pluma](https://github.com/xelser/gruvbox-gtksourceview) by [@xelser](https://github.com/xelser/)
 - [Sublime Text](https://github.com/KarimLeVallois/gruvbox-material-sublime-text) by [@KarimLeVallois](https://github.com/KarimLeVallois)
 - [Vim](https://github.com/sainnhe/gruvbox-material) by [@sainnhe](https://github.com/sainnhe)
-- [Visual Studio Code](https://github.com/sainnhe/gruvbox-material-vscode) by [@sainnhe](https://github.com/sainnhe)
+- [Visual Studio Code](https://github.com/snrico/gruvbox-material-vscode-community) by [@snrico](https://github.com/snrico)
+- [ARCHIVED- Visual Studio Code](https://github.com/sainnhe/gruvbox-material-vscode) by [@sainnhe](https://github.com/sainnhe)
 - [Xed](https://github.com/xelser/gruvbox-gtksourceview) by [@xelser](https://github.com/xelser/)
 
 ## Terminal Emulators
