@@ -32,7 +32,7 @@ Color reference: see this [post](https://www.sainnhe.dev/post/contributing-guide
 - [Alacritty](https://gist.github.com/kamek-pf/2eae4f570061a97788a8a9ca4c893797) by [@kamek-pf](https://github.com/kamek-pf/)
 - [Alacritty](https://gist.github.com/sainnhe/ad5cbc4f05c4ced83f80e54d9a75d22f) by [@sainnhe](https://github.com/sainnhe)
 - [Foot](https://gist.github.com/rehanzo/71f882adb28b7870b6643cd9eb0e944a) by [@rehanzo](https://github.com/rehanzo/)
-- [Ghostty](https://github.com/dot-1q/gruvbox-material-ghostty) by [@dot-1q](https://github.com/dot-1q)
+- [Ghostty](https://github.com/vlanx/gruvbox-material-ghostty) by [@vlanx](https://github.com/vlanx)
 - [Hyper](https://github.com/wheredoesyourmindgo/hyper-gruvbox-material) by [@wheredoesyourmindgo](https://github.com/wheredoesyourmindgo)
 - [iTerm2](https://github.com/AAlakkad/gruvbox-material-iterm2) by [@AAlakkad](https://github.com/AAlakkad)
 - [iTerm2](https://github.com/sainnhe/dotfiles/tree/master/.macos/iTerm2/colors) by [@sainnhe](https://github.com/sainnhe)
